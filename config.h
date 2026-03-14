@@ -130,8 +130,8 @@ char *termname = "st-256color";
 unsigned int tabspaces = 2;
 
 /* bg opacity */
-float alpha = 0.88;
-float alphaUnfocused = 0.7;
+float alpha = 1.0;
+float alphaUnfocused = 0.85;
 
 /*
  * drag and drop escape characters
@@ -143,32 +143,32 @@ char *xdndescchar = " !\"#$&'()*;<>?[\\]^`{|}~";
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 	/* 8 normal colors */
-	"black",
-	"red3",
-	"green3",
-	"yellow3",
-	"blue2",
-	"magenta3",
-	"cyan3",
-	"gray90",
-
+	"#101010", /* black   */
+	"#7c7c7c", /* red     */
+	"#8e8e8e", /* green   */
+	"#a0a0a0", /* yellow  */
+	"#686868", /* blue    */
+	"#747474", /* magenta */
+	"#868686", /* cyan    */
+	"#b9b9b9", /* white   */
+ 
 	/* 8 bright colors */
-	"gray50",
-	"red",
-	"green",
-	"yellow",
-	"#5c5cff",
-	"magenta",
-	"cyan",
-	"white",
-
+	"#525252", /* bright black   */
+	"#7c7c7c", /* bright red     */
+	"#8e8e8e", /* bright green   */
+	"#a0a0a0", /* bright yellow  */
+	"#686868", /* bright blue    */
+	"#747474", /* bright magenta */
+	"#868686", /* bright cyan    */
+	"#f7f7f7", /* bright white   */
+ 
 	[255] = 0,
-
+ 
 	/* more colors can be added after 255 to use with DefaultXX */
-	"#add8e6", /* 256 -> cursor */
-	"#555555", /* 257 -> rev cursor*/
-	"#000000", /* 258 -> bg */
-	"#e5e5e5", /* 259 -> fg */
+	"#464646", /* 256 -> cursor */
+	"#f7f7f7", /* 257 -> rev cursor */
+	"#f7f7f7", /* 258 -> bg */
+	"#464646", /* 259 -> fg */
 };
 
 /*
